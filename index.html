@@ -66,6 +66,35 @@
     <button type="reset" class="btn btn-primary">Reset</button>
 </form><br><br>
 </div>
+<!-- Popup Modal -->
+<div class="modal fade" id="promoPopup" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      
+      <div class="modal-header">
+        <h5 class="modal-title">🎬 Special Promotion</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      
+      <div class="modal-body text-center">
+        <h4>🔥 Buy 2 Get 1 Free!</h4>
+        <p>เฉพาะวันนี้เท่านั้น สำหรับทุก Event</p>
+        <p>Enjoy your show 🍿</p>
+      </div>
+      
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script>
+  window.onload = function() {
+    var myModal = new bootstrap.Modal(document.getElementById('promoPopup'));
+    myModal.show();
+  }
+</script>
 
 </body>
 </html>
