@@ -1,10 +1,10 @@
 function checkNID() {
-  let nid = (document.getElementById("nid").value).trim();
-  if (nid.length != 13) {
-    return false;
-  } else {
-	return true;
-  }
+    let nid = document.getElementById("nid").value.trim();
+    if (/^\d{13}$/.test(nid)) {
+        return true;
+    } else {
+        return false;
+    }
 }
 
 function checkTicketNo() {
